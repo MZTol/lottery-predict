@@ -1,0 +1,345 @@
+{
+  "version": "model-registry-v3",
+  "updated_at": "2026-12-06 05:56:24",
+  "kl8": {
+    "numbers": {
+      "selected_strategy": "omission",
+      "strategy_label": "当前遗漏",
+      "effective_strategy": "model",
+      "effective_strategy_label": "综合模型",
+      "selection_source": "最多300期回放动态选择",
+      "sample_count": 300,
+      "confidence": "未证实",
+      "selected_stats": {
+        "sample_count": 300,
+        "average_hits": 2.5867,
+        "random_baseline": 2.5,
+        "delta": 0.0867,
+        "confidence": "未证实",
+        "z_score": 1.116
+      },
+      "candidates": {
+        "model": {
+          "sample_count": 297,
+          "average_hits": 2.4175,
+          "random_baseline": 2.5,
+          "delta": -0.0825,
+          "confidence": "未证实",
+          "z_score": -1.132
+        },
+        "frequency": {
+          "sample_count": 300,
+          "average_hits": 2.3867,
+          "random_baseline": 2.5,
+          "delta": -0.1133,
+          "confidence": "未证实",
+          "z_score": -1.531
+        },
+        "omission": {
+          "sample_count": 300,
+          "average_hits": 2.5867,
+          "random_baseline": 2.5,
+          "delta": 0.0867,
+          "confidence": "未证实",
+          "z_score": 1.116
+        },
+        "interval": {
+          "sample_count": 300,
+          "average_hits": 2.64,
+          "random_baseline": 2.5,
+          "delta": 0.14,
+          "confidence": "未证实",
+          "z_score": 1.789
+        },
+        "linear_score": {
+          "sample_count": 300,
+          "average_hits": 2.4967,
+          "random_baseline": 2.5,
+          "delta": -0.0033,
+          "confidence": "未证实",
+          "z_score": -0.041
+        },
+        "nearest_draw": {
+          "sample_count": 300,
+          "average_hits": 2.4267,
+          "random_baseline": 2.5,
+          "delta": -0.0733,
+          "confidence": "未证实",
+          "z_score": -0.909
+        }
+      }
+    }
+  },
+  "dlt": {
+    "front": {
+      "selected_strategy": "model",
+      "strategy_label": "综合模型",
+      "effective_strategy": "model",
+      "effective_strategy_label": "综合模型",
+      "selection_source": "最多300期回放动态选择",
+      "sample_count": 298,
+      "confidence": "未证实",
+      "selected_stats": {
+        "sample_count": 298,
+        "average_hits": 0.7215,
+        "random_baseline": 0.7143,
+        "delta": 0.0072,
+        "confidence": "未证实",
+        "z_score": 0.167
+      },
+      "candidates": {
+        "model": {
+          "sample_count": 298,
+          "average_hits": 0.7215,
+          "random_baseline": 0.7143,
+          "delta": 0.0072,
+          "confidence": "未证实",
+          "z_score": 0.167
+        },
+        "frequency": {
+          "sample_count": 300,
+          "average_hits": 0.7333,
+          "random_baseline": 0.7143,
+          "delta": 0.019,
+          "confidence": "未证实",
+          "z_score": 0.443
+        },
+        "omission": {
+          "sample_count": 300,
+          "average_hits": 0.6667,
+          "random_baseline": 0.7143,
+          "delta": -0.0476,
+          "confidence": "未证实",
+          "z_score": -1.172
+        },
+        "interval": {
+          "sample_count": 300,
+          "average_hits": 0.67,
+          "random_baseline": 0.7143,
+          "delta": -0.0443,
+          "confidence": "未证实",
+          "z_score": -1.018
+        },
+        "linear_score": {
+          "sample_count": 300,
+          "average_hits": 0.65,
+          "random_baseline": 0.7143,
+          "delta": -0.0643,
+          "confidence": "未证实",
+          "z_score": -1.505
+        },
+        "nearest_draw": {
+          "sample_count": 300,
+          "average_hits": 0.6933,
+          "random_baseline": 0.7143,
+          "delta": -0.021,
+          "confidence": "未证实",
+          "z_score": -0.521
+        }
+      }
+    },
+    "back": {
+      "selected_strategy": "model",
+      "strategy_label": "综合模型",
+      "effective_strategy": "model",
+      "effective_strategy_label": "综合模型",
+      "selection_source": "最多300期回放动态选择",
+      "sample_count": 298,
+      "confidence": "未证实",
+      "selected_stats": {
+        "sample_count": 298,
+        "average_hits": 0.3121,
+        "random_baseline": 0.3333,
+        "delta": -0.0213,
+        "confidence": "未证实",
+        "z_score": -0.78
+      },
+      "candidates": {
+        "model": {
+          "sample_count": 298,
+          "average_hits": 0.3121,
+          "random_baseline": 0.3333,
+          "delta": -0.0213,
+          "confidence": "未证实",
+          "z_score": -0.78
+        },
+        "frequency": {
+          "sample_count": 300,
+          "average_hits": 0.3133,
+          "random_baseline": 0.3333,
+          "delta": -0.02,
+          "confidence": "未证实",
+          "z_score": -0.736
+        },
+        "omission": {
+          "sample_count": 300,
+          "average_hits": 0.3267,
+          "random_baseline": 0.3333,
+          "delta": -0.0067,
+          "confidence": "未证实",
+          "z_score": -0.226
+        },
+        "interval": {
+          "sample_count": 300,
+          "average_hits": 0.3233,
+          "random_baseline": 0.3333,
+          "delta": -0.01,
+          "confidence": "未证实",
+          "z_score": -0.36
+        },
+        "linear_score": {
+          "sample_count": 300,
+          "average_hits": 0.3367,
+          "random_baseline": 0.3333,
+          "delta": 0.0033,
+          "confidence": "未证实",
+          "z_score": 0.12
+        },
+        "nearest_draw": {
+          "sample_count": 300,
+          "average_hits": 0.31,
+          "random_baseline": 0.3333,
+          "delta": -0.0233,
+          "confidence": "未证实",
+          "z_score": -0.836
+        }
+      }
+    }
+  },
+  "ssq": {
+    "front": {
+      "selected_strategy": "frequency",
+      "strategy_label": "近期高频",
+      "effective_strategy": "model",
+      "effective_strategy_label": "综合模型",
+      "selection_source": "最多300期回放动态选择",
+      "sample_count": 300,
+      "confidence": "较强",
+      "selected_stats": {
+        "sample_count": 300,
+        "average_hits": 1.2,
+        "random_baseline": 1.0909,
+        "delta": 0.1091,
+        "confidence": "较强",
+        "z_score": 2.227
+      },
+      "candidates": {
+        "model": {
+          "sample_count": 299,
+          "average_hits": 1.1538,
+          "random_baseline": 1.0909,
+          "delta": 0.0629,
+          "confidence": "未证实",
+          "z_score": 1.238
+        },
+        "frequency": {
+          "sample_count": 300,
+          "average_hits": 1.2,
+          "random_baseline": 1.0909,
+          "delta": 0.1091,
+          "confidence": "较强",
+          "z_score": 2.227
+        },
+        "omission": {
+          "sample_count": 300,
+          "average_hits": 0.9967,
+          "random_baseline": 1.0909,
+          "delta": -0.0942,
+          "confidence": "较弱",
+          "z_score": -1.965
+        },
+        "interval": {
+          "sample_count": 300,
+          "average_hits": 1.0533,
+          "random_baseline": 1.0909,
+          "delta": -0.0376,
+          "confidence": "未证实",
+          "z_score": -0.799
+        },
+        "linear_score": {
+          "sample_count": 300,
+          "average_hits": 1.0467,
+          "random_baseline": 1.0909,
+          "delta": -0.0442,
+          "confidence": "未证实",
+          "z_score": -0.94
+        },
+        "nearest_draw": {
+          "sample_count": 300,
+          "average_hits": 1.0933,
+          "random_baseline": 1.0909,
+          "delta": 0.0024,
+          "confidence": "未证实",
+          "z_score": 0.05
+        }
+      }
+    },
+    "back": {
+      "selected_strategy": "model",
+      "strategy_label": "综合模型",
+      "effective_strategy": "model",
+      "effective_strategy_label": "综合模型",
+      "selection_source": "最多300期回放动态选择",
+      "sample_count": 299,
+      "confidence": "未证实",
+      "selected_stats": {
+        "sample_count": 299,
+        "average_hits": 0.0736,
+        "random_baseline": 0.0625,
+        "delta": 0.0111,
+        "confidence": "未证实",
+        "z_score": 0.734
+      },
+      "candidates": {
+        "model": {
+          "sample_count": 299,
+          "average_hits": 0.0736,
+          "random_baseline": 0.0625,
+          "delta": 0.0111,
+          "confidence": "未证实",
+          "z_score": 0.734
+        },
+        "frequency": {
+          "sample_count": 300,
+          "average_hits": 0.07,
+          "random_baseline": 0.0625,
+          "delta": 0.0075,
+          "confidence": "未证实",
+          "z_score": 0.509
+        },
+        "omission": {
+          "sample_count": 300,
+          "average_hits": 0.07,
+          "random_baseline": 0.0625,
+          "delta": 0.0075,
+          "confidence": "未证实",
+          "z_score": 0.509
+        },
+        "interval": {
+          "sample_count": 300,
+          "average_hits": 0.05,
+          "random_baseline": 0.0625,
+          "delta": -0.0125,
+          "confidence": "未证实",
+          "z_score": -0.993
+        },
+        "linear_score": {
+          "sample_count": 300,
+          "average_hits": 0.08,
+          "random_baseline": 0.0625,
+          "delta": 0.0175,
+          "confidence": "未证实",
+          "z_score": 1.117
+        },
+        "nearest_draw": {
+          "sample_count": 300,
+          "average_hits": 0.0533,
+          "random_baseline": 0.0625,
+          "delta": -0.0092,
+          "confidence": "未证实",
+          "z_score": -0.707
+        }
+      }
+    }
+  }
+}
